@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=OmSettings
+Comment=Change Omarchy settings in one place
+Comment[da]=Skift Omarchys indstillinger ét sted
+Exec=omsettings
+Icon=omsettings
+Terminal=false
+Categories=Settings;System;
+StartupWMClass=omsettings
